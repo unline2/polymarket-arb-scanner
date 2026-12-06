@@ -1,0 +1,160 @@
+{
+  "ts": "2026-12-06T13:33:55.021271+08:00",
+  "note": "Trimmed YES-side books for one mutually exclusive event (Fed Decision in December). Token ids are placeholders.",
+  "books": {
+    "DEMO_YES_1": {
+      "asset_id": "DEMO_YES_1",
+      "bids": [],
+      "asks": [
+        {
+          "price": "0.001",
+          "size": "107784.02"
+        },
+        {
+          "price": "0.002",
+          "size": "57406.12"
+        },
+        {
+          "price": "0.003",
+          "size": "22015.91"
+        }
+      ],
+      "min_order_size": "5",
+      "tick_size": "0.001",
+      "neg_risk": true,
+      "last_trade_price": "0.001"
+    },
+    "DEMO_YES_2": {
+      "asset_id": "DEMO_YES_2",
+      "bids": [
+        {
+          "price": "0.001",
+          "size": "1836791.58"
+        }
+      ],
+      "asks": [
+        {
+          "price": "0.002",
+          "size": "54294.72"
+        },
+        {
+          "price": "0.003",
+          "size": "266069.58"
+        },
+        {
+          "price": "0.004",
+          "size": "341.76"
+        }
+      ],
+      "min_order_size": "5",
+      "tick_size": "0.001",
+      "neg_risk": true,
+      "last_trade_price": "0.002"
+    },
+    "DEMO_YES_3": {
+      "asset_id": "DEMO_YES_3",
+      "bids": [
+        {
+          "price": "0.014",
+          "size": "29.99"
+        },
+        {
+          "price": "0.013",
+          "size": "1469.99"
+        },
+        {
+          "price": "0.012",
+          "size": "47502.56"
+        }
+      ],
+      "asks": [
+        {
+          "price": "0.016",
+          "size": "13567.49"
+        },
+        {
+          "price": "0.017",
+          "size": "94402.71"
+        },
+        {
+          "price": "0.018",
+          "size": "213587.65"
+        }
+      ],
+      "min_order_size": "5",
+      "tick_size": "0.001",
+      "neg_risk": true,
+      "last_trade_price": "0.984"
+    },
+    "DEMO_YES_4": {
+      "asset_id": "DEMO_YES_4",
+      "bids": [
+        {
+          "price": "0.967",
+          "size": "1412.66"
+        },
+        {
+          "price": "0.966",
+          "size": "25014.19"
+        },
+        {
+          "price": "0.965",
+          "size": "14618.81"
+        }
+      ],
+      "asks": [
+        {
+          "price": "0.968",
+          "size": "21697.7"
+        },
+        {
+          "price": "0.969",
+          "size": "17705.86"
+        },
+        {
+          "price": "0.97",
+          "size": "2932.71"
+        }
+      ],
+      "min_order_size": "5",
+      "tick_size": "0.001",
+      "neg_risk": true,
+      "last_trade_price": "0.967"
+    },
+    "DEMO_YES_5": {
+      "asset_id": "DEMO_YES_5",
+      "bids": [
+        {
+          "price": "0.011",
+          "size": "43220.45"
+        },
+        {
+          "price": "0.01",
+          "size": "6439.59"
+        },
+        {
+          "price": "0.009",
+          "size": "12308.3"
+        }
+      ],
+      "asks": [
+        {
+          "price": "0.012",
+          "size": "216845.92"
+        },
+        {
+          "price": "0.013",
+          "size": "52017.76"
+        },
+        {
+          "price": "0.014",
+          "size": "71669.82"
+        }
+      ],
+      "min_order_size": "5",
+      "tick_size": "0.001",
+      "neg_risk": true,
+      "last_trade_price": "0.011"
+    }
+  }
+}

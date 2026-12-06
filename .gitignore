@@ -1,0 +1,22 @@
+# Local snapshots and scrape output (do not commit raw JSON)
+data/*.json
+data/**/*.json
+
+# Secrets and local env
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+.envrc
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/

@@ -1,0 +1,79 @@
+[
+  {
+    "q": "Will Bayern Munich win the 2026-27 UEFA Champions League Championship?",
+    "end": "2027-06-20T03:59:00Z",
+    "fee": {
+      "exponent": 1,
+      "rate": 0.05,
+      "takerOnly": true,
+      "rebateRate": 0.15
+    },
+    "NO_asks": [
+      [
+        0.9,
+        53960.16
+      ],
+      [
+        0.91,
+        28804.12
+      ],
+      [
+        0.92,
+        61413.88
+      ]
+    ],
+    "NO_bids": [
+      [
+        0.89,
+        76024.35
+      ],
+      [
+        0.88,
+        37900.6
+      ],
+      [
+        0.87,
+        38977.87
+      ]
+    ],
+    "ts": "2026-12-06T13:38:19.403878+08:00",
+    "slug": "will-bayern-munich-win-the-2026-27-uefa-champions-league-championship-20260701202025565",
+    "desc": "This market will resolve according to the team that wins the 2026-27 UEFA Champions League Championship. If at any point it becomes impossible for a listed team to win the 2026-27 UEFA Champions League Championship per the rules of UEFA Champions League (e.g., they are elimina..."
+  },
+  {
+    "q": "Putin out as President of Russia by June 30, 2027?",
+    "end": "2027-07-01T03:59:00Z",
+    "fee": null,
+    "NO_asks": [
+      [
+        0.92,
+        36003.93
+      ],
+      [
+        0.93,
+        33830.94
+      ],
+      [
+        0.94,
+        33473.68
+      ]
+    ],
+    "NO_bids": [
+      [
+        0.91,
+        43358.95
+      ],
+      [
+        0.9,
+        18525.48
+      ],
+      [
+        0.89,
+        16074.19
+      ]
+    ],
+    "ts": "2026-12-06T13:38:19.531164+08:00",
+    "slug": "putin-out-as-president-of-russia-by-june-30-2027",
+    "desc": "This market will resolve to “Yes” if Vladimir Putin ceases to be President of Russia for any period of time between market creation and the specified date (ET). Otherwise, this market will resolve to “No”. An announcement of Vladimir Putin's resignation/removal before this mar..."
+  }
+]

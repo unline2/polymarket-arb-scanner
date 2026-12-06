@@ -1,0 +1,93 @@
+{
+  "slug": "fed-decision-in-december-20260729232808632",
+  "title": "Fed Decision in December?",
+  "neg": true,
+  "aug": false,
+  "end": "2026-12-10T04:59:00Z",
+  "vol": 108776603.88,
+  "sb": 0.993,
+  "sa": 0.998,
+  "n": 5,
+  "markets": [
+    {
+      "q": "Will the Fed decrease interest rates by 50+ bps after the December 2026 meeting?",
+      "git": "50+ bps decrease",
+      "slug": "will-the-fed-decrease-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808633",
+      "toks": [
+        "DEMO_YES_1",
+        "DEMO_NO_1"
+      ],
+      "fee": {
+        "exponent": 1,
+        "rate": 0.01,
+        "takerOnly": true,
+        "rebateRate": 0.25
+      },
+      "cat": "economics_fees"
+    },
+    {
+      "q": "Will the Fed decrease interest rates by 25 bps after the December 2026 meeting?",
+      "git": "25 bps decrease",
+      "slug": "will-the-fed-decrease-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808634",
+      "toks": [
+        "DEMO_YES_2",
+        "DEMO_NO_2"
+      ],
+      "fee": {
+        "exponent": 1,
+        "rate": 0.01,
+        "takerOnly": true,
+        "rebateRate": 0.25
+      },
+      "cat": "economics_fees"
+    },
+    {
+      "q": "Will there be no change in Fed interest rates after the December 2026 meeting?",
+      "git": "No change",
+      "slug": "will-there-be-no-change-in-fed-interest-rates-after-the-december-2026-meeting-20260729232808635",
+      "toks": [
+        "DEMO_YES_3",
+        "DEMO_NO_3"
+      ],
+      "fee": {
+        "exponent": 1,
+        "rate": 0.01,
+        "takerOnly": true,
+        "rebateRate": 0.25
+      },
+      "cat": "economics_fees"
+    },
+    {
+      "q": "Will the Fed increase interest rates by 25 bps after the December 2026 meeting?",
+      "git": "25 bps increase",
+      "slug": "will-the-fed-increase-interest-rates-by-25-bps-after-the-december-2026-meeting-20260729232808636",
+      "toks": [
+        "DEMO_YES_4",
+        "DEMO_NO_4"
+      ],
+      "fee": {
+        "exponent": 1,
+        "rate": 0.01,
+        "takerOnly": true,
+        "rebateRate": 0.25
+      },
+      "cat": "economics_fees"
+    },
+    {
+      "q": "Will the Fed increase interest rates by 50+ bps after the December 2026 meeting?",
+      "git": "50+ bps increase",
+      "slug": "will-the-fed-increase-interest-rates-by-50-bps-after-the-december-2026-meeting-20260729232808637",
+      "toks": [
+        "DEMO_YES_5",
+        "DEMO_NO_5"
+      ],
+      "fee": {
+        "exponent": 1,
+        "rate": 0.01,
+        "takerOnly": true,
+        "rebateRate": 0.25
+      },
+      "cat": "economics_fees"
+    }
+  ]
+}
